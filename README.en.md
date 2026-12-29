@@ -1,6 +1,6 @@
 [![Brain Atlas Index · Human brain atlases and segmentation tools](assets/atlas.svg)](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en)
 
-[简体中文](README.md)　·　**English**　　|　　**[Open the English index ↗](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en)**　·　[打开中文检索页 ↗](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh)
+**English**　·　[简体中文](README.zh-CN.md)　　|　　**[Open the English index ↗](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en)**　·　[打开中文检索页 ↗](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh)
 
 # Human brain atlases and segmentation tools
 

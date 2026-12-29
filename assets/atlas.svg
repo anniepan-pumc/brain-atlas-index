@@ -4,7 +4,7 @@
 <rect width="1056" height="175" fill="url(#bg)" rx="15"/>
 <g transform="translate(42 44) scale(1.36)"><path fill="#5ed3be" d="m15 0 15 8-15 8L0 8Z"/><path fill="none" stroke="#a1e6da" stroke-width="3" d="m1 15 14 7 14-7M1 22l14 7 14-7"/></g>
 <text x="103" y="83" font-family="Arial,Helvetica,sans-serif" font-size="51" font-weight="bold" letter-spacing="-1.7" fill="#fff">Brain Atlas Index</text>
-<text x="43" y="129" font-size="21" font-family="Arial,Helvetica,sans-serif" fill="#b9dce4">人脑图谱与分割工具　 /　 Human brain atlases and segmentation tools</text>
+<text x="43" y="129" font-size="21" font-family="Arial,Helvetica,sans-serif" fill="#b9dce4">Human brain atlases and segmentation tools　 /　 人脑图谱与分割工具</text>
 <g transform="translate(725 0) scale(.78)" fill="none"><defs>
  <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M0 23V0H23" stroke="#81bccb" stroke-width=".8" opacity=".42"/></pattern>
  <linearGradient id="fade"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".25" stop-color="#fff"/><stop offset=".78" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>

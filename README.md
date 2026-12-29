@@ -1,52 +1,52 @@
-[![人脑图谱与分割工具 · Brain Atlas Index](assets/atlas.svg)](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh)
+[![Brain Atlas Index · Human brain atlases and segmentation tools](assets/atlas.svg)](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en)
 
-**简体中文**　·　[English](README.en.md)　　|　　**[打开中文检索页 ↗](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh)**　·　[Open in English ↗](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en)
+**English**　·　[简体中文](README.zh-CN.md)　　|　　**[Open the English index ↗](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en)**　·　[打开中文检索页 ↗](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh)
 
-# 人脑图谱与分割工具
+# Human brain atlases and segmentation tools
 
-查找适合研究人群和影像空间的脑图谱，了解如何取得文件、提取指标和引用原始工作。索引同时收录解剖与功能分区、配准模板、手工标注库和个体分割工具。
+Find an atlas that matches your study population and image space, locate the files, and identify the work to cite. The index covers anatomical and functional parcellations, registration templates, manually labeled datasets and tools for individual scans.
 
-**185 项资源**　·　**10 个分类**　·　**228 条引用记录**　·　资料截至 2026 年 12 月 28 日
+**185 resources** · **10 categories** · **228 references** · Catalog snapshot of 28 December 2026
 
-## 从研究问题开始
+## Start with a research question
 
-| 研究问题 | 建议先看 | 选择时要核对什么 |
+| Research question | Start here | What to check |
 | --- | --- | --- |
-| 如何构建功能连接矩阵？ | [AAL3](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-001) · [Schaefer](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-064) · [Yeo](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-065) | 按解剖结构还是功能网络分区？时间序列的列顺序与标签表是否一致？ |
-| 如何从个人 T1 影像测量体积或厚度？ | [FreeSurfer aseg](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-005) · [DK](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-006) · [FastSurfer](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-100) | 目标指标需要体积分割，还是还需重建皮层表面？ |
-| 怎样区分海马亚区？ | [HippoSF](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-016) · [ASHS-PMC](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-138) · [HippUnfold](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-142) | 有哪些扫描序列？协议如何划分亚区，结果在体积空间还是表面空间？ |
-| 如何统计白质 FA 或 MD？ | [JHU 白质标签](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-034) · [JHU 纤维束概率图](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-035) · [TractSeg](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-063) | 使用离散区域、群体概率权重，还是个体纤维束掩膜？ |
-| 如何选择配准参考？ | [FSL MNI152](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-051) · [ICBM 2009c 非对称版](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-185) | 核对完整空间名称、对称性、体素大小和仿射矩阵。 |
-| 哪套模板适合发育研究？ | [CRL 胎儿](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-150) · [dHCP 新生儿](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-161) · [UNC 婴幼儿](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-168) | 确认模板使用孕周、经后年龄还是出生后年龄，再匹配扫描时点。 |
+| How do I build a functional connectivity matrix? | [AAL3](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-001) · [Schaefer](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-064) · [Yeo](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-065) | Do you need anatomical regions or functional networks? Do time series columns follow the label key? |
+| How do I measure volume or thickness from T1 MRI? | [FreeSurfer aseg](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-005) · [DK](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-006) · [FastSurfer](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-100) | Is a labeled volume sufficient, or does the measure require reconstructed surfaces? |
+| Which hippocampal subfields can I measure? | [HippoSF](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-016) · [ASHS-PMC](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-138) · [HippUnfold](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-142) | Check the required sequences, subfield boundaries and whether outputs use voxels or surfaces. |
+| How do I summarize white matter FA or MD? | [JHU labels](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-034) · [JHU tract probabilities](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-035) · [TractSeg](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-063) | Choose between discrete labels, population probability weights and subject-specific tract masks. |
+| Which reference should I register to? | [FSL MNI152](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-051) · [Asymmetric ICBM 2009c](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-185) | Check the full space name, symmetry, voxel size and affine matrix. |
+| Which template fits a developmental cohort? | [CRL fetal](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-150) · [dHCP neonatal](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-161) · [UNC infant](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-168) | Match age at scan to the template’s definition of gestational, postmenstrual or postnatal age. |
 
-## 检索、比较与分享
+## Search, compare and share
 
-1. **输入关键词。** 试试 `海马 体积`、`FreeSurfer 海马` 或 `AAL3v1_1mm`。空格表示同时匹配。也可输入作者、DOI、PMID 或条目编号，例如 `#005`。
-2. **缩小范围。** 选择“局部结构”，搜索 `丘脑`，再按获取方式筛选。切换中英文会保留关键词、筛选条件和展开状态。
-3. **展开资源名称。** “获取步骤”指向具体文件或申请渠道，“常用方法”介绍一种分析方法及检查要点，“引用与适用范围”解释文献与当前条目的关系。
-4. **保存结果。** 可以复制单条引文或本项全部引文。“复制链接”会生成带有当前语言和条目编号的公开网址，例如 [FreeSurfer #005](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-005)。
+1. **Combine terms.** Try `hippocampal volume`, `FreeSurfer 海马` or `AAL3v1_1mm`. Spaces require all terms to match. Search by author, DOI, PMID or entry ID such as `#005`.
+2. **Narrow the results.** Select “Regional anatomy”, search for `thalamus` and filter by access type. Switching languages preserves the query, filters and expanded entries.
+3. **Select a resource name.** “How to access” points to files or an application route. “Common method” describes one analysis and the checks it calls for. “References and scope” explains why each source is listed.
+4. **Save a reference or link.** Copy one citation or all citations for an entry. “Copy link” gives you a public URL with the current language and entry ID, such as [FreeSurfer #005](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-005).
 
-**离线检索**　从仓库保存 [index.html](./index.html) 的原始文件，用浏览器打开即可。两种语言、书目和检索功能都在这个文件中。访问外部网站时需要联网。
+**Offline use** · Save the raw [index.html](./index.html) file and open it in a browser. Both languages, the bibliography and search work offline. External sites require a connection.
 
-## 两个常见的版本问题
+## Two practical questions about versions and outputs
 
-### 下载了 AAL3v2，为什么看到 AAL3v1？
+### Why does the AAL3v2 package contain AAL3v1 files?
 
-[GIN 用户手册，第 1–2 页](https://gin.cnrs.fr/wp-content/uploads/AAL3_UserGuide_April2024.pdf) 说明，AAL3v2 更新了软件包中的许可说明，图谱数据沿用 AAL3v1。1 mm 文件为 `AAL3v1_1mm.nii.gz`，2 mm 文件为 `AAL3v1.nii.gz`。请使用对应的标签表，保留编号中的空缺。若用 [CAT12 转换版](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-004)，还需记录转换后的空间和文件名。
+The [GIN user guide, pp. 1–2](https://gin.cnrs.fr/wp-content/uploads/AAL3_UserGuide_April2024.pdf) explains that AAL3v2 updated the package terms while retaining the AAL3v1 atlas. Use `AAL3v1_1mm.nii.gz` for 1 mm or `AAL3v1.nii.gz` for 2 mm. Match the label table and preserve gaps in the IDs. For the [CAT12 conversion](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-004), also record the target space and file name.
 
-### FreeSurfer 的分割图和统计表有什么区别？
+### Where does FreeSurfer store the labels and measurements?
 
-在 `recon-all` 的受试者目录中，`mri/aseg.mgz` 记录逐体素的分割标签，可在 Freeview 中叠加到 T1 上检查边界。`stats/aseg.stats` 提供结构体积等统计量，可用 `asegstats2table` 汇总多名受试者。详见 [输出文件说明](https://surfer.nmr.mgh.harvard.edu/fswiki/ReconAllOutputFiles) 和 [汇总命令文档](https://surfer.nmr.mgh.harvard.edu/fswiki/asegstats2table)。
+In a subject’s `recon-all` directory, `mri/aseg.mgz` contains voxel labels. Overlay it on the T1 image in Freeview to inspect boundaries. The file `stats/aseg.stats` contains measurements including regional volumes. Use `asegstats2table` to gather these across participants. See the [output file guide](https://surfer.nmr.mgh.harvard.edu/fswiki/ReconAllOutputFiles) and [command documentation](https://surfer.nmr.mgh.harvard.edu/fswiki/asegstats2table).
 
-## 在论文中记录与引用
+## Report and cite your analysis
 
-建议保存图谱与软件版本、实际文件名、标签表、参考空间、配准方向、重采样方法、区域统计规则和质量控制记录。使用概率图时写明阈值或加权方法。
+Record the atlas and software versions, file names, label key, reference space, transform direction, interpolation, regional summaries and quality checks. For probability maps, specify the threshold or weighting rule.
 
-- **按实际使用的版本选引文。** [Rolls 等（2020）](https://doi.org/10.1016/j.neuroimage.2019.116189) 描述 AAL3 分区。使用转换版时，另记录转换来源。[MultiConn](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-059) 的 [2021 年版](https://doi.org/10.5281/zenodo.4919132) 和 [2026 年版](https://doi.org/10.5281/zenodo.20341016) 数据集同名，DOI 各不相同。
-- **区分资源与书目。** 同一图谱的不同版本或空间可分别列项。185 项资源共关联 276 次引用，按 DOI 去重后为 204 篇学术论文、2 篇预印本和 22 条数据记录。书目来自 Europe PMC、Crossref、DataCite 和 G-Node。部分记录是上游方法或评测研究，引用前请核对原文。
+- **Cite the release you used.** [Rolls et al. (2020)](https://doi.org/10.1016/j.neuroimage.2019.116189) describes AAL3. Credit any subsequent conversion separately. The [2021](https://doi.org/10.5281/zenodo.4919132) and [2026](https://doi.org/10.5281/zenodo.20341016) releases of [MultiConn](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-059) share a title but have distinct DOIs.
+- **Interpret the counts.** Versions and spaces may have separate entries. The 185 entries link to references 276 times. Deduplication by DOI yields 204 papers, 2 preprints and 22 dataset records from Europe PMC, Crossref, DataCite and G-Node. Some references describe an upstream method or an evaluation. Check the original before citing it.
 
-## 数据范围与反馈
+## Scope and corrections
 
-仓库仅收录检索信息和来源链接，不托管图谱文件、标签表、模型权重或受试者数据。获取和使用条件以相应版本的发布说明为准。条目顺序不代表性能排名。
+The repository provides metadata and source links. Atlas files, label tables, model weights and participant data stay with their providers. Check the terms of each release. The order of entries does not rank performance.
 
-[GIF](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-095)、[DeepNAT](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-102)、[PSP 皮层下图谱](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-117)、[JHU-neonate-SS](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-166) 和 [Chinese2020](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-178) 仍需确认完整资源的获取途径。发现更新时，欢迎用中文或英文在 [GitHub Issues](https://github.com/anniepan-pumc/brain-atlas-index/issues) 提供条目编号、修正建议及来源链接。请勿附上可识别个人的信息、受试者影像或访问凭证。
+Access to the complete resources remains unconfirmed for [GIF](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-095), [DeepNAT](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-102), the [PSP subcortical atlas](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-117), [JHU-neonate-SS](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-166) and [Chinese2020](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-178). To suggest an update, open a [GitHub issue](https://github.com/anniepan-pumc/brain-atlas-index/issues) in English or Chinese with the entry ID, correction and a source link. Keep personal information, participant images and credentials private.

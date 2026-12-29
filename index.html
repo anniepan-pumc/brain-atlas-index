@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'; img-src data:">
-<meta name="description" content="双语人脑图谱与分割工具索引。Search 185 human brain atlases, templates and segmentation tools by anatomy, method or reference.">
+<meta name="description" content="Search 185 human brain atlases, templates and segmentation tools by anatomy, method or reference. 双语人脑图谱与分割工具索引。">
 <meta name="theme-color" content="#102d41">
-<title>人脑图谱与分割工具 · Brain Atlas Index</title>
+<title>Human brain atlases and segmentation tools · Brain Atlas Index</title>
 <style>:root{--ink:#152f43;--sub:#536c7a;--sea:#076d67;--teal:#007368;--edge:#d8e4e8;--mint:#e4f5ef;--blue:#2b607e;--bg:#f3f7f8;--gold:#855415;--red:#92404b}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei",sans-serif}
@@ -202,8 +202,8 @@ textarea{width:100%;height:190px;margin-top:12px;font-size:14px}
 <div class="actions">
 <a id="readme" target="_blank" rel="noopener" data-zh="使用指南" data-en="Guide"></a>
 <a class="github" target="_blank" rel="noopener" href="https://github.com/anniepan-pumc/brain-atlas-index">GitHub ↗</a>
-<div class="languages" role="group" aria-label="语言 / Language">
-<button lang="zh-CN" data-lang="zh">中文</button><button lang="en" data-lang="en">English</button>
+<div class="languages" role="group" aria-label="Language / 语言">
+<button lang="en" data-lang="en">English</button><button lang="zh-CN" data-lang="zh">中文</button>
 </div>
 </div>
 </nav>
@@ -282,7 +282,7 @@ textarea{width:100%;height:190px;margin-top:12px;font-size:14px}
 <span data-zh="获取方式与首条引用" data-en="Access &amp; first reference"></span>
 <span data-zh="资源入口" data-en="Source"></span></div>
 <div id="results"></div></section>
-<noscript>请启用 JavaScript 进行检索。Enable JavaScript to search the index.</noscript>
+<noscript>Enable JavaScript to search the index. 请启用 JavaScript 进行检索。</noscript>
 </main>
 <footer class="wrap">
 <div class="footerbar"><a href="https://github.com/anniepan-pumc/brain-atlas-index" target="_blank" rel="noopener">Brain Atlas Index · GitHub ↗</a><a href="#top" data-zh="回到顶部 ↑" data-en="Back to top ↑"></a></div>
@@ -301,9 +301,12 @@ const repo='https://github.com/anniepan-pumc/brain-atlas-index';
 const canonical='https://anniepan-pumc.github.io/brain-atlas-index/';
 const byId=Object.fromEntries(items.map(x=>[x.id,x]));
 const opened=new Set();
-let shown=[],timer,lang='zh';
+let shown=[],timer,lang='en';
 const params=new URL(location.href).searchParams;
-try{if(localStorage.getItem('atlasLanguage')==='en')lang='en'}catch{}
+try{
+ const saved=localStorage.getItem('atlasLanguage');
+ if(saved==='en'||saved==='zh')lang=saved;
+}catch{}
 if(['zh','en'].includes(params.get('lang')))lang=params.get('lang');
 const t=(zh,en)=>lang==='zh'?zh:en;
 const display=x=>lang==='zh'?x:{...x,...english[x.id]};
@@ -323,7 +326,7 @@ function labels(){
  document.title=t('人脑图谱与分割工具 · Brain Atlas Index','Human brain atlases and segmentation tools · Brain Atlas Index');
  document.querySelectorAll('[data-zh]').forEach(n=>n.textContent=n.dataset[lang]);
  document.querySelectorAll('[data-lang]').forEach(n=>n.setAttribute('aria-pressed',String(n.dataset.lang===lang)));
- $('#readme').href=repo+'/blob/main/'+t('README.md','README.en.md');
+ $('#readme').href=repo+'/blob/main/'+t('README.zh-CN.md','README.md');
  hint();
  $('#q').setAttribute('aria-label',t('搜索图谱、脑区、方法、作者或 DOI','Search atlases, anatomy, methods, authors or DOI'));
  $('.filters').setAttribute('aria-label',t('检索与筛选','Search and filters'));
