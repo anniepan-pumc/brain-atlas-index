@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 175" role="img" aria-labelledby="title">
+<title id="title">Brain Atlas Index · 人脑图谱与分割工具</title>
+<defs><linearGradient id="bg"><stop stop-color="#102d41"/><stop offset="1" stop-color="#174159"/></linearGradient></defs>
+<rect width="1056" height="175" fill="url(#bg)" rx="15"/>
+<g transform="translate(42 44) scale(1.36)"><path fill="#5ed3be" d="m15 0 15 8-15 8L0 8Z"/><path fill="none" stroke="#a1e6da" stroke-width="3" d="m1 15 14 7 14-7M1 22l14 7 14-7"/></g>
+<text x="103" y="83" font-family="Arial,Helvetica,sans-serif" font-size="51" font-weight="bold" letter-spacing="-1.7" fill="#fff">Brain Atlas Index</text>
+<text x="43" y="129" font-size="21" font-family="Arial,Helvetica,sans-serif" fill="#b9dce4">人脑图谱与分割工具　 /　 Human brain atlases and segmentation tools</text>
+<g transform="translate(725 0) scale(.78)" fill="none"><defs>
+ <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M0 23V0H23" stroke="#81bccb" stroke-width=".8" opacity=".42"/></pattern>
+ <linearGradient id="fade"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".25" stop-color="#fff"/><stop offset=".78" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <mask id="veil"><rect width="400" height="224" fill="url(#fade)"/></mask>
+ <clipPath id="cortex"><path id="outline" d="M101 139C85 142 68 128 71 114Q62 103 75 86Q74 69 93 61Q99 45 119 44Q128 30 147 32Q156 22 176 25Q192 16 211 24Q230 19 247 32Q269 30 281 47Q302 48 311 69Q326 73 326 91Q342 104 332 119Q337 135 319 142Q311 151 295 145Q282 154 264 149Q253 147 234 150Q217 162 201 158Q190 168 175 164Q154 173 141 156Q128 151 133 138Q116 145 101 139Z"/></clipPath>
+</defs>
+<rect x="0" y="4" width="400" height="207" fill="url(#grid)" mask="url(#veil)"/>
+<g stroke="#549faa" stroke-width="1"><path d="M45 46h12m-6-6v12m305 132h12m-6-6v12M51 163v12m-6-6h12M351 46h12m-6-6v12"/></g>
+<g stroke="#102e41" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7">
+<path fill="#5a91a6" d="M199 144Q213 163 222 167Q212 180 233 182L247 202L263 197L250 157Z"/>
+<path fill="#548fa4" stroke="#8fbec5" stroke-width="1" d="M240 148Q230 174 247 179Q262 193 280 185Q308 187 312 164Q313 145 295 138Z"/>
+<path stroke-width="1.5" d="M250 153q28 8 51-4m-57 10q37 12 63-4m-61 11q32 10 61-3m-56 10q30 9 54-2m-48 8q26 6 41-1"/>
+<g clip-path="url(#cortex)">
+<path fill="#419c9e" d="M60 18H342V170H60Z"/>
+<path fill="#5fbba9" d="M56 35L161 8Q180 42 154 53Q135 62 147 80Q160 92 136 104Q118 110 128 141L55 155Z"/>
+<path fill="#77cebf" d="M77 45L160 8Q183 41 154 53Q140 58 132 68Q121 71 114 60Q107 50 96 62Z"/>
+<path fill="#389092" d="M67 117Q76 119 90 107T120 95Q132 90 146 97Q152 99 136 104Q119 110 130 150L84 149Z"/>
+<path fill="#42aa9e" d="M160 11Q183 41 154 53Q143 58 145 77Q159 93 138 103Q124 107 129 140L165 114Q182 109 181 87Q154 71 180 50Q194 46 198 13Z"/>
+<path fill="#edac6c" d="M194 14Q197 36 181 48Q159 64 175 84Q194 103 166 116L194 111Q219 96 203 80Q190 65 204 51Q220 34 213 14Z"/>
+<path fill="#83cbbb" d="M209 8Q222 33 204 51Q190 65 203 80Q219 96 194 111L228 95Q235 87 229 71Q217 60 234 48Q249 36 237 14Z"/>
+<path fill="#4d9dba" d="M237 14Q249 36 234 48Q217 60 229 71Q235 87 228 95Q235 81 257 92L289 86Q272 64 290 42Z"/>
+<path fill="#76baca" d="M290 42Q272 64 289 86Q304 101 290 112L339 104L338 47Z"/>
+<path fill="#4a85a4" d="M274 95Q291 93 296 104Q305 116 322 103L343 99V159H276Q259 115 274 95Z"/>
+<path fill="#558ea5" d="M124 154Q129 126 156 115Q210 107 231 93Q250 81 275 96Q285 108 275 126Q265 138 280 158L159 178Z"/>
+<path fill="#69b7bb" d="M125 147Q151 125 190 126Q215 125 242 108Q253 101 277 108L271 127Q241 122 228 134Q212 145 193 146Q161 147 143 164Z"/>
+<path d="M75 85Q92 76 107 84Q114 91 120 95M116 82Q131 85 135 77M146 33Q137 38 139 44M85 120Q99 110 105 116T116 125M102 139Q95 133 101 126M163 104Q168 95 161 87M255 45Q242 60 260 68Q275 75 267 83M237 66Q247 64 253 77M306 67Q293 73 306 83Q315 91 307 95M324 119Q312 133 298 123M286 140Q294 131 305 139M181 164Q185 158 183 153M248 149Q235 142 252 136"/>
+</g>
+<use href="#outline" stroke="#b8e6df" stroke-width="1.2"/>
+</g>
+<g stroke="#f7dfac" opacity=".78" stroke-width=".85"><path stroke-dasharray="3 4" d="M111 65h167M189 9v105"/><circle cx="189" cy="65" r="9"/></g>
+<circle cx="189" cy="65" r="3.5" fill="#fff1cd"/>
+</g></svg>
