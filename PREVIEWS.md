@@ -9,6 +9,9 @@ The images are modified illustrations made for this noncommercial research index
 [New examples](#additional-examples) · [Online sources](#on-demand-sources) · [Local files](#local-only)  
 [新增示例](#additional-examples) · [按需加载](#on-demand-sources) · [仅限本机](#local-only)
 
+[Atlases · 98](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en) · [Segmentation tools · 7](https://anniepan-pumc.github.io/brain-atlas-index/tools.html?lang=en)  
+[图谱与模板 · 98](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh) · [分割工具 · 7](https://anniepan-pumc.github.io/brain-atlas-index/tools.html?lang=zh)
+
 **105 public previews** cover 61 built-in illustrations and 44 source-hosted examples. Among the 102 examples in the earlier local edition, 95 are represented here, including an alternate thalamus reconstruction for 017. Ten additional entries now have examples. Seven more records can be viewed from a compatible local edition. They are excluded from the public count.
 
 **公开预览共 105 项**，含 61 项内置示例和 44 项从数据源按需读取的示例。原本机版的 102 项中有 95 项可公开查看（017 使用替代版本），另新增 10 项。其余 7 项可从兼容的本机版读取，不计入公开数量。
@@ -62,7 +65,7 @@ Gaser C, Dahnke R, Thompson PM, Kurth F, Luders E, The Alzheimer's Disease Neuro
 
 ### Atlas 005
 
-[recon-all / aseg](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-005) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-005) · [Source / 来源](https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense) · MGH · [FreeSurfer Software License](NOTICES.txt)
+[recon-all / aseg](https://anniepan-pumc.github.io/brain-atlas-index/tools.html?lang=en#atlas-005) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/tools.html?lang=zh#atlas-005) · [Source / 来源](https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense) · MGH · [FreeSurfer Software License](NOTICES.txt)
 
 `fsaverage / aseg.mgz`
 
@@ -149,7 +152,7 @@ Fischl B (2012). [FreeSurfer](https://doi.org/10.1016/j.neuroimage.2012.01.021).
 
 ### Atlas 021
 
-[SAMSEG](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-021) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-021) · [Source / 来源](https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense) · MGH · [FreeSurfer Software License](NOTICES.txt)
+[SAMSEG](https://anniepan-pumc.github.io/brain-atlas-index/tools.html?lang=en#atlas-021) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/tools.html?lang=zh#atlas-021) · [Source / 来源](https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense) · MGH · [FreeSurfer Software License](NOTICES.txt)
 
 `MNI 2009c Asym / samseg.t1.nii.gz`
 
@@ -157,7 +160,7 @@ Puonti O, Iglesias JE, Van Leemput K (2016). [Fast and sequence-adaptive whole-b
 
 ### Atlas 022
 
-[SynthSeg](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-022) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-022) · [Source / 来源](https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense) · MGH · [FreeSurfer Software License](NOTICES.txt)
+[SynthSeg](https://anniepan-pumc.github.io/brain-atlas-index/tools.html?lang=en#atlas-022) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/tools.html?lang=zh#atlas-022) · [Source / 来源](https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense) · MGH · [FreeSurfer Software License](NOTICES.txt)
 
 `MNI 2009c Asym / synthseg.t1.nii.gz`
 
@@ -165,7 +168,7 @@ Billot B, Greve DN, Puonti O, Thielscher A, Van Leemput K, Fischl B, Dalca AV, I
 
 ### Atlas 023
 
-[ScLimbic](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-023) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-023) · [Source / 来源](https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense) · MGH · [FreeSurfer Software License](NOTICES.txt)
+[ScLimbic](https://anniepan-pumc.github.io/brain-atlas-index/tools.html?lang=en#atlas-023) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/tools.html?lang=zh#atlas-023) · [Source / 来源](https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense) · MGH · [FreeSurfer Software License](NOTICES.txt)
 
 `MNI 2009c Asym / sclimbic.t1.nii.gz`
 
@@ -538,7 +541,7 @@ Marcus DS, Wang TH, Parker J, Csernansky JG, Morris JC, Buckner RL (2007). [Open
 
 ### Atlas 113
 
-[MASSP (Nighres)](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-113) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-113) · [Source / 来源](https://doi.org/10.21942/uva.19646313.v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+[MASSP (Nighres)](https://anniepan-pumc.github.io/brain-atlas-index/tools.html?lang=en#atlas-113) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/tools.html?lang=zh#atlas-113) · [Source / 来源](https://doi.org/10.21942/uva.19646313.v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 `massp2021-parcellation_decade-18to80.nii.gz`
 
@@ -615,13 +618,13 @@ The browser contacts the selected host only after a click. It checks the file ag
 
 ### Online 017
 
-[ThalamicNuclei · FreeSurfer](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-017) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-017) · [Project / 项目](https://surfer.nmr.mgh.harvard.edu/fswiki/SubfieldAtlasesICBMspace)
+[ThalamicNuclei · FreeSurfer](https://anniepan-pumc.github.io/brain-atlas-index/tools.html?lang=en#atlas-017) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/tools.html?lang=zh#atlas-017) · [Project / 项目](https://surfer.nmr.mgh.harvard.edu/fswiki/SubfieldAtlasesICBMspace)
 
 - [iglesias_HCP278_ST76_PG264_MNI152NLin2009cAsym_atlas_regions.mat](https://raw.githubusercontent.com/canlab/Neuroimaging_Pattern_Masks/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations/2018_Iglesias_thalamic_reconstruction/iglesias_HCP278_ST76_PG264_MNI152NLin2009cAsym_atlas_regions.mat)
 
 ### Online 019
 
-[HypothalamicSubunits · Billot](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-019) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-019) · [Project / 项目](https://github.com/canlab/Neuroimaging_Pattern_Masks/tree/master/Atlases_and_parcellations/2020_iglesias_hypothalamus)
+[HypothalamicSubunits · Billot](https://anniepan-pumc.github.io/brain-atlas-index/tools.html?lang=en#atlas-019) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/tools.html?lang=zh#atlas-019) · [Project / 项目](https://github.com/canlab/Neuroimaging_Pattern_Masks/tree/master/Atlases_and_parcellations/2020_iglesias_hypothalamus)
 
 - [iglesias_hypothal_hcp278_MNI152NLin2009cAsym_probability_maps.nii.gz](https://raw.githubusercontent.com/canlab/Neuroimaging_Pattern_Masks/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations/2020_iglesias_hypothalamus/iglesias_hypothal_hcp278_MNI152NLin2009cAsym_probability_maps.nii.gz)
 
@@ -888,9 +891,9 @@ The browser contacts the selected host only after a click. It checks the file ag
 
 本机补充图谱及 017 的原版
 
-Choose **Connect local previews** and select your existing local edition HTML. Seven new local entries and the original 017 preview are accepted after digest verification. The page does not execute scripts in that file, upload its contents, or store them after the tab closes. You can also open a single authorized NIfTI file within a record. The original files and the local edition are not distributed here.
+Choose **Connect local previews** and select your existing local edition HTML on each page. Seven new local entries and the original 017 preview are accepted after digest verification. The page does not execute scripts in that file, upload its contents, or store them after the tab closes. You can also open a single authorized NIfTI file within a record. The original files and the local edition are not distributed here.
 
-选择“连接本机预览”并选取已有的扩展版 HTML。页面只接受通过校验的以下 7 项补充预览及 017 的原版本机预览，不执行文件中的脚本，不上传或持久保存文件内容。也可以在条目内打开获准使用的单个 NIfTI 文件。仓库不提供这些图谱文件及本机扩展版。
+分别在两页选择“连接本机预览”并选取已有的扩展版 HTML。页面只接受通过校验的以下 7 项补充预览及 017 的原版本机预览，不执行文件中的脚本，不上传或持久保存文件内容。也可以在条目内打开获准使用的单个 NIfTI 文件。仓库不提供这些图谱文件及本机扩展版。
 
 [016 HippoSF · FreeSurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/SubfieldAtlasesICBMspace) · [017 ThalamicNuclei · FreeSurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/SubfieldAtlasesICBMspace) · [018 BrainstemSS · FreeSurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/SubfieldAtlasesICBMspace)
 
