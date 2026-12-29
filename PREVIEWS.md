@@ -6,11 +6,18 @@ The images are modified illustrations made for this noncommercial research index
 
 这些图片是为非商业研究索引制作的彩色切面。仅收录选定的切面，不含原始强度影像或完整分割体积。各图源的条款分别适用于对应图片，原始研究文献可从条目中查看。
 
+[New examples](#additional-examples) · [Online sources](#on-demand-sources) · [Local files](#local-only)  
+[新增示例](#additional-examples) · [按需加载](#on-demand-sources) · [仅限本机](#local-only)
+
+**105 public previews** cover 61 built-in illustrations and 44 source-hosted examples. Among the 102 examples in the earlier local edition, 95 are represented here, including an alternate thalamus reconstruction for 017. Ten additional entries now have examples. Seven more records can be viewed from a compatible local edition. They are excluded from the public count.
+
+**公开预览共 105 项**，含 61 项内置示例和 44 项从数据源按需读取的示例。原本机版的 102 项中有 95 项可公开查看（017 使用替代版本），另新增 10 项。其余 7 项可从兼容的本机版读取，不计入公开数量。
+
 ## Reading the panels · 如何读图
 
-Each plane samples up to five slices from the occupied part of the volume. The opening slice favors broad coverage and visible regions. The axes move independently. Coordinates are one-based indices on a right–anterior–superior (RAS) grid, not millimeters or stereotactic coordinates. Axial and coronal panels show anatomical left on screen left. The sagittal view puts anterior on the left. The artery atlas omits side markers because the source conventions need review.
+Each plane samples up to five slices from the occupied part of the volume. The opening slice favors broad coverage and visible regions. The axes move independently. Coordinates are one-based indices on a right–anterior–superior (RAS) grid, not millimeters or stereotactic coordinates. Axial and coronal panels show anatomical left on screen left. The sagittal view puts anterior on the left. Markers are suppressed when laterality is uncertain (068 and 180).
 
-每个方向从有分区覆盖的范围中选取最多五层，优先显示覆盖较广、分区较多的切面。三个方向各自选层。序号按 RAS 网格从 1 开始，不能用作毫米坐标或立体定位坐标。轴位和冠状位的图像左侧对应解剖左侧，矢状位的前方在左。供血区图谱省略了尚待核实的侧别标记。
+每个方向从有分区覆盖的范围中选取最多五层，优先显示覆盖较广、分区较多的切面。三个方向各自选层。序号按 RAS 网格从 1 开始，不能用作毫米坐标或立体定位坐标。轴位和冠状位的图像左侧对应解剖左侧，矢状位的前方在左。第 068、180 项存在方向不确定性，省略待核实的标记。
 
 The renderer reorients image axes from the affine, resamples oblique labels by nearest neighbor, crops empty margins and preserves in-plane proportions. Colors distinguish labels within a preview. They have no shared anatomical meaning across atlases. The viewer reports IDs for sampled regions and names where a matching key is available. The method for probabilities is described in each relevant panel. Views are for orientation only.
 
@@ -470,27 +477,447 @@ Alexander B, Yang JY, Yao SHW, Wu MH, Chen J, Kelly CE, Ball G, Matthews LG, Sea
 
 Spencer APC, Byrne H, Lee-Kelland R, Jary S, Thoresen M, Cowan FM, Chakkarapani E, Brooks JCW (2022). [An Age-Specific Atlas for Delineation of White Matter Pathways in Children Aged 6-8 Years](https://doi.org/10.1089/brain.2021.0058).
 
-## On-demand sources · 按需加载的图源
+## Additional examples
 
-These releases are fetched directly by your browser only when requested. Review the source requirements before use. Files chosen on your device are never sent to the server.
+新增内置示例
 
-仅在主动选择后从原项目读取，请先核对使用条件。本地选择的文件不会上传。
+### Atlas 013
 
-- [#024 · Brainnetome · BNA246](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-024) · [bnatlas.nii.gz](https://raw.githubusercontent.com/brainnetome/bnatlasviewer/222a037a2295421156b50f4ec269ecdab59ebef0/content/bnatlas.nii.gz)
-- [#026 · Julich-Brain · 3.0.3 / 3.1](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-026) · [julichbrain3.nii.gz](https://raw.githubusercontent.com/ChristianGaser/cat12/6b71e09b92cb29cb58e40af65299ef00716bf279/templates_MNI152NLin2009cAsym/julichbrain3.nii.gz)
-- [#028 · Neuroparc · 1 mm volumes](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-028) · [Desikan_space-MNI152NLin6_res-1x1x1.nii.gz](https://raw.githubusercontent.com/neurodata/neuroparc/5a5e7469671e65cb58087c47b69d0edb71dc2966/atlases/label/Human/Desikan_space-MNI152NLin6_res-1x1x1.nii.gz)
-- [#058 · NatBrainLab · Catani / Thiebaut de Schotten](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-058) · [natbrainlab.nii.gz](https://raw.githubusercontent.com/rordenlab/MRIcroGL/d853f053d83aa8098caeddc001d276c3c5ecf8f4/Resources/atlas/natbrainlab.nii.gz)
-- [#067 · Thalamic nuclei · Lausanne / MIAL](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-067) · [thalamus.nii.gz](https://raw.githubusercontent.com/ChristianGaser/cat12/6b71e09b92cb29cb58e40af65299ef00716bf279/templates_MNI152NLin2009cAsym/thalamus.nii.gz)
-- [#070 · Neuromorphometrics · SPM](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-070) · [labels_Neuromorphometrics.nii](https://raw.githubusercontent.com/spm/spm12/03ac9473cad402407b6472228377c0167fdc54b8/tpm/labels_Neuromorphometrics.nii)
-- [#075 · IBSR v2.0](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-075) · [ibsr.nii.gz](https://raw.githubusercontent.com/ChristianGaser/cat12/6b71e09b92cb29cb58e40af65299ef00716bf279/templates_MNI152NLin2009cAsym/ibsr.nii.gz)
-- [#082 · NextBrain · MNI152 1 mm derivative](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-082) · [nextbrain_wholebrain_MNI152_1mm.nii.gz](https://raw.githubusercontent.com/compneurobilbao/nextbrain-mni-atlas/27826640aa5d1644e135d8be99ae25194352428c/nextbrain_wholebrain_MNI152_1mm.nii.gz)
-- [#083 · JHU-MNI-SS Type II · Mori](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-083) · [mori.nii.gz](https://raw.githubusercontent.com/ChristianGaser/cat12/6b71e09b92cb29cb58e40af65299ef00716bf279/templates_MNI152NLin2009cAsym/mori.nii.gz)
-- [#085 · CAT12 · Cobra](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-085) · [cobra.nii.gz](https://raw.githubusercontent.com/ChristianGaser/cat12/6b71e09b92cb29cb58e40af65299ef00716bf279/templates_MNI152NLin2009cAsym/cobra.nii.gz)
-- [#086 · CAT12 · volumetric atlases](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-086) · [neuromorphometrics.nii.gz](https://raw.githubusercontent.com/ChristianGaser/cat12/6b71e09b92cb29cb58e40af65299ef00716bf279/templates_MNI152NLin2009cAsym/neuromorphometrics.nii.gz)
-- [#087 · CAT12 · Anatomy 3](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-087) · [anatomy3.nii.gz](https://raw.githubusercontent.com/ChristianGaser/cat12/6b71e09b92cb29cb58e40af65299ef00716bf279/templates_MNI152NLin2009cAsym/anatomy3.nii.gz)
-- [#114 · MuSus-100](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-114) · [mixed.nii.gz](https://raw.githubusercontent.com/SMILE-Lab-ShanghaiTech/MuSus-100_Atlas/e564cdb9a61df41ee08086d77c1049588eaa8b6d/label/mixed.nii.gz)
-- [#118 · NMS-SNc](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-118) · [SN_L_probatlas27_50.nii.gz](https://raw.githubusercontent.com/apoorvasafai/NMS-SNc-atlas/17119e158ef449f8bcddd7a988336061deb21425/SN_L_probatlas27_50.nii.gz)
-- [#144 · SUIT / Diedrichsen Anatom](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-144) · [atl-Anatom_space-SUIT_dseg.nii](https://raw.githubusercontent.com/DiedrichsenLab/cerebellar_atlases/6857dfa732de6dd60c94da2f84d0b15ccf316618/Diedrichsen_2009/atl-Anatom_space-SUIT_dseg.nii)
-- [#152 · CHN fetal brain atlas](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-152) · [Atlas_30w_labels.nii.gz](https://raw.githubusercontent.com/Thea-Eddie-Amy/CHN-fetal-brain-atlas/6c5d0e34a84dd17addccc18f4533b7bceca6b44d/Atlas_30w_labels.nii.gz)
-- [#154 · Ganglionic Eminence fetal atlas](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-154) · [tissue-t30.00_dhcp.nii.gz](https://raw.githubusercontent.com/tommaso-ciceri/MRI-based-spatio-temporal-atlas-of-ganglionic-eminence/f6c04efcf56d75b06ae89c049f342373a9fba25a/parcellations/tissues_21/tissue-t30.00_dhcp.nii.gz)
-- [#184 · THOMAS · CAT12 conversion](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-184) · [thalamic_nuclei.nii.gz](https://raw.githubusercontent.com/ChristianGaser/cat12/6b71e09b92cb29cb58e40af65299ef00716bf279/templates_MNI152NLin2009cAsym/thalamic_nuclei.nii.gz)
+[Brodmann ex vivo / PALS-B12](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-013) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-013) · [Source / 来源](https://surfer.nmr.mgh.harvard.edu/fswiki/BrodmannAreaMaps) · [FreeSurfer terms](NOTICES.txt)
+
+`fsaverage · *_exvivo.thresh.label`
+
+FreeSurfer 8.1.0. For each cortical voxel in the fsaverage ribbon, the nearest white or pial vertex supplies its thresholded ex vivo label. Overlapping vertices are omitted. Display IDs separate hemispheres.
+
+在 fsaverage 皮层带内就近取白质面或软脑膜面顶点的离体阈值标签。重叠顶点留空，显示编号区分左右半球。
+
+Fischl B, Rajendran N, Busa E, Augustinack J, Hinds O, Yeo BT, Mohlberg H, Amunts K, Zilles K, Zilles K (2008). [Cortical folding patterns and predicting cytoarchitecture](https://doi.org/10.1093/cercor/bhm225).  
+Van Essen DC (2005). [A Population-Average, Landmark- and Surface-based (PALS) atlas of human cerebral cortex](https://doi.org/10.1016/j.neuroimage.2005.06.058).
+
+### Atlas 059
+
+[MultiConn](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-059) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-059) · [Source / 来源](https://doi.org/10.5281/zenodo.4919132) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+`wmatlas.scale1.bundcount.nii.gz`
+
+Alemán-Gómez, Griffa, Houde, Najdenovska, Bach Cuadra, Descoteaux and Hagmann. Scale 1 bundle counts grouped by powers of two, from 1 to ≥512. Colors indicate count ranges.
+
+第 1 尺度的体素纤维束数量，从 1 到 ≥512 按 2 的幂分档。颜色表示数量范围，不区分纤维束名称。
+
+Alemán-Gómez Y, Griffa A, Houde JC, Najdenovska E, Magon S, Cuadra MB, Descoteaux M, Hagmann P (2022). [A multi-scale probabilistic atlas of the human connectome](https://doi.org/10.1038/s41597-022-01624-8).  
+Alemán-Gómez, Yasser; Griffa, Alessandra; Houde, J. C.; Najdenovska, Elena; Bach Cuadra, Meritxell; Descoteaux, Maxime; Hagmann, Patric (2021). [Dataset: A multi-scale probabilistic atlas of the human connectome](https://doi.org/10.5281/zenodo.4919132).  
+Alemán-Gómez, Yasser; Griffa, Alessandra; Houde, J. C.; Najdenovska, Elena; Bach Cuadra, Meritxell; Spencer, Arthur PC; Descoteaux, Maxime; Hagmann, Patric (2026). [Dataset: A multi-scale probabilistic atlas of the human connectome](https://doi.org/10.5281/zenodo.20341016).
+
+### Atlas 076
+
+[Mindboggle-101](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-076) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-076) · [Source / 来源](https://doi.org/10.5281/zenodo.22070005) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [FreeSurfer terms](NOTICES.txt)
+
+`DKT31atlas101subjects.gcs → fsaverage`
+
+Klein and Tourville. The two DKT31atlas101subjects classifiers from [Mindboggle](https://osf.io/kgdey/) were applied to the left and right fsaverage spheres with FreeSurfer 8.1.0 mris_ca_label, projected as in 013. The [separate manual subcortical set](https://doi.org/10.5281/zenodo.22071825) was not used.
+
+用 FreeSurfer 在 fsaverage 双侧球面上运行 Mindboggle-101 的 DKT31 分类器，再按第 013 项的方法投影。未使用单独发布的手工皮层下标注。
+
+Klein A, Tourville J (2012). [101 labeled brain images and a consistent human cortical labeling protocol](https://doi.org/10.3389/fnins.2012.00171).
+
+### Atlas 090
+
+[OASIS-30 · ANTs Atropos](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-090) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-090) · [Source / 来源](https://github.com/templateflow/tpl-OASIS30ANTs/blob/master/template_description.json) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+`tpl-OASIS30ANTs_res-1_desc-tissues6_dseg.nii.gz`
+
+Avants and Tustison, OASIS30ANTs via TemplateFlow. Six tissue classes from the res-1 segmentation, with its matching TSV.
+
+采用 TemplateFlow 的 OASIS30ANTs 六类组织图和配套 TSV。
+
+[TemplateFlow volume / 图源](https://templateflow.s3.amazonaws.com/tpl-OASIS30ANTs/tpl-OASIS30ANTs_res-1_desc-tissues6_dseg.nii.gz)
+
+Avants BB, Tustison NJ, Wu J, Cook PA, Gee JC (2011). [An open source multivariate framework for n-tissue segmentation with evaluation on public data](https://doi.org/10.1007/s12021-011-9109-y).  
+Tustison NJ, Cook PA, Klein A, Song G, Das SR, Duda JT, Kandel BM, van Strien N, Stone JR, Gee JC, Avants BB (2014). [Large-scale evaluation of ANTs and FreeSurfer cortical thickness measurements](https://doi.org/10.1016/j.neuroimage.2014.05.044).  
+Marcus DS, Wang TH, Parker J, Csernansky JG, Morris JC, Buckner RL (2007). [Open Access Series of Imaging Studies (OASIS): cross-sectional MRI data in young, middle aged, nondemented, and demented older adults](https://doi.org/10.1162/jocn.2007.19.9.1498).
+
+### Atlas 113
+
+[MASSP (Nighres)](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-113) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-113) · [Source / 来源](https://doi.org/10.21942/uva.19646313.v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+`massp2021-parcellation_decade-18to80.nii.gz`
+
+Bazin and Forstmann. The published 18–80 year MASSP 2021 parcellation was reoriented from RPS to RAS. This example does not contain the Nighres model priors.
+
+MASSP 2021 的 18–80 岁分区图从 RPS 重排为 RAS。未使用算法包的先验文件。
+
+Bazin PL, Alkemade A, Mulder MJ, Henry AG, Forstmann BU (2020). [Multi-contrast anatomical subcortical structures parcellation](https://doi.org/10.7554/elife.59430).  
+Bazin PL, Groot JM, Miletic S, Groenewegen L, Trutti AC, Mulder MJ, Forstmann BU, Alkemade A (2025). [Automated parcellation and atlasing of the human subcortex with ultra-high resolution quantitative MRI](https://doi.org/10.1162/imag_a_00560).  
+Bazin, P.L.E.A.; Forstmann, B.U.; Alkemade, J.M.; Miletić, S.; Isherwood, S.J.S (2022). [MASSP 2021 Lifespan Probabilistic Atlas](https://doi.org/10.21942/uva.19646313.v1).
+
+### Atlas 168
+
+[UNC Infant 0-1-2 (Shi)](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-168) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-168) · [Source / 来源](https://github.com/templateflow/tpl-UNCInfant/blob/master/template_description.json) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+`tpl-UNCInfant_cohort-1_atlas-AAL_res-1_dseg.nii.gz`
+
+Shi, Yap, Wu, Jia, Gilmore, Lin and Shen. TemplateFlow cohort 1, neonatal AAL, curated by O. Esteban.
+
+采用 TemplateFlow 第 1 组新生儿 AAL 分区，来源为 Shi 等的 UNC 婴儿图谱。
+
+[TemplateFlow volume / 图源](https://templateflow.s3.amazonaws.com/tpl-UNCInfant/cohort-1/tpl-UNCInfant_cohort-1_atlas-AAL_res-1_dseg.nii.gz)
+
+Shi F, Yap PT, Wu G, Jia H, Gilmore JH, Lin W, Shen D (2011). [Infant brain atlases from neonates to 1- and 2-year-olds](https://doi.org/10.1371/journal.pone.0018746).
+
+### Atlas 175
+
+[MNI Pediatric / NIHPD](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-175) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-175) · [Source / 来源](https://github.com/templateflow/tpl-MNIPediatricAsym) · [MNI notice](NOTICES.txt)
+
+`MNIPediatricAsym · cohort 1 · 2 mm · CSF / GM / WM`
+
+Fonov, Evans, Botteron, Almli, McKinstry and Collins. TemplateFlow cohort 1, 4.5–18.5 years, 2 mm. The highest of CSF, GM and WM tissue priors is shown above a 0.10 minimum.
+
+全龄组 4.5–18.5 岁，2 mm。比较脑脊液、灰质、白质先验，最大值低于 0.10 留空。
+
+[CSF](https://templateflow.s3.amazonaws.com/tpl-MNIPediatricAsym/cohort-1/tpl-MNIPediatricAsym_cohort-1_res-2_label-CSF_probseg.nii.gz) · [GM](https://templateflow.s3.amazonaws.com/tpl-MNIPediatricAsym/cohort-1/tpl-MNIPediatricAsym_cohort-1_res-2_label-GM_probseg.nii.gz) · [WM](https://templateflow.s3.amazonaws.com/tpl-MNIPediatricAsym/cohort-1/tpl-MNIPediatricAsym_cohort-1_res-2_label-WM_probseg.nii.gz)
+
+Fonov V, Evans AC, Botteron K, Almli CR, McKinstry RC, Collins DL, Brain Development Cooperative Group (2011). [Unbiased average age-appropriate atlases for pediatric studies](https://doi.org/10.1016/j.neuroimage.2010.07.033).  
+Fonov V, Evans A, McKinstry R, Almli C, Collins D (2009). [Unbiased nonlinear average age-appropriate brain templates from birth to adulthood](https://doi.org/10.1016/s1053-8119(09)70884-5).
+
+### Atlas 180
+
+[Chinese adult multimodal atlas](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-180) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-180) · [Source / 来源](https://github.com/bieqa/AdultBrainAtlas) · [Attribution · NITRC](https://www.nitrc.org/projects/adultatlas/)
+
+`adult_atlas_label_20Func_94WM.img`
+
+Anqi Qiu and colleagues. The label image has 20 functional and 94 white matter regions. Some names disagree with the side inferred from the header. All directional markers and names are withheld. Do not use for laterality.
+
+Anqi Qiu 团队发布的 20 个功能区及 94 个白质区。部分名称与文件头所示侧别不一致，隐藏所有方向标记和脑区名称，不可用于判断侧别。
+
+Zhu J, Qiu A (2022). [Chinese adult brain atlas with functional and white matter parcellation](https://doi.org/10.1038/s41597-022-01476-2).
+
+## On-demand sources
+
+按需加载的原项目文件
+
+The browser contacts the selected host only after a click. It checks the file against its SHA-256 digest before generating the views in memory. This repository contains no rendered cuts for these entries. Source conditions and citations still apply. Files may be unavailable when the original service changes or is unreachable.
+
+点击后浏览器才向对应图源发出请求，核对 SHA-256 后在内存中生成切面。仓库不收录这些条目的预览图。请遵守图源的使用条件并引用原始工作。图源更新或不可达时，在线预览可能暂时无法使用。
+
+- **034–050** · [Oxford FSL terms](https://fsl.fmrib.ox.ac.uk/fsl/docs/license.html) · [FSL data](https://git.fmrib.ox.ac.uk/fsl/data_atlases) · [XTRACT](https://git.fmrib.ox.ac.uk/fsl/data_atlases_xtract). For permitted noncommercial research. Check the individual atlas terms. 047 and 050 use published 75% summary maps. 048 and 049 use 50%.  
+  仅用于符合 FSL 及各图源要求的非商业研究。047、050 使用官方 75% 汇总图，048、049 使用 50% 汇总图。与本机版所用的多通道文件不同。
+- **017** · [CANlab thalamic reconstruction](https://github.com/canlab/Neuroimaging_Pattern_Masks/tree/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations/2018_Iglesias_thalamic_reconstruction). The published region list defines 46 nonoverlapping nuclei from 618 participants. Its asymmetric MNI2009c coordinates differ from the symmetric FreeSurfer reference below.  
+  采用 618 人的 CANlab 重建版，46 个丘脑核团互不重叠。它使用非对称 MNI2009c 网格，与下方 FreeSurfer 对称参考版有别。
+- **027** · [openCANLab2024](https://github.com/canlab/Neuroimaging_Pattern_Masks/tree/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations/2024_CANLab_atlas) coarse 2 mm. The browser reads the 496 published labels and in-mask voxel indices directly from the verified MAT workspace. No MATLAB code runs.  
+  采用开放替代版粗分区。浏览器直接读取已核对的 MAT 文件中的 496 个标签及掩膜内索引，不执行 MATLAB 代码。
+- **019, 111, 120, 129** · [CANlab builds](https://github.com/canlab/Neuroimaging_Pattern_Masks/tree/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations). Use the linked build notes and original references. 019, 120 and 129 show the highest channel with a minimum of 0.10. 111 is a combined coverage mask, with no per-nucleus separation.  
+  019、120、129 取各体素最大概率通道，低于 10% 留空。111 只显示合并掩膜，不区分核团。
+- **077** · [Mindboggle joint fusion](https://doi.org/10.5281/zenodo.22070005) in MNI152, loaded from the project. The restrictions on [manual labels](https://doi.org/10.5281/zenodo.22071825) are separate.  
+  从 Mindboggle 项目读取 MNI152 联合融合图。手工标注有独立条款。
+- **089** · [SPM tissue priors](https://github.com/spm/spm/blob/main/spm_templates.md) from IXI. 51 MB. Only the first three channels are compared at a 0.10 minimum.  
+  从 SPM12 项目读取约 51 MB，比较灰质、白质、脑脊液前三个通道，低于 10% 留空。
+- **115** · [HybraPD](https://github.com/SMILE-Lab-ShanghaiTech/HybraPD). Research use only. 仅限科研。
+
+### Online 017
+
+[ThalamicNuclei · FreeSurfer](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-017) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-017) · [Project / 项目](https://surfer.nmr.mgh.harvard.edu/fswiki/SubfieldAtlasesICBMspace)
+
+- [iglesias_HCP278_ST76_PG264_MNI152NLin2009cAsym_atlas_regions.mat](https://raw.githubusercontent.com/canlab/Neuroimaging_Pattern_Masks/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations/2018_Iglesias_thalamic_reconstruction/iglesias_HCP278_ST76_PG264_MNI152NLin2009cAsym_atlas_regions.mat)
+
+### Online 019
+
+[HypothalamicSubunits · Billot](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-019) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-019) · [Project / 项目](https://github.com/canlab/Neuroimaging_Pattern_Masks/tree/master/Atlases_and_parcellations/2020_iglesias_hypothalamus)
+
+- [iglesias_hypothal_hcp278_MNI152NLin2009cAsym_probability_maps.nii.gz](https://raw.githubusercontent.com/canlab/Neuroimaging_Pattern_Masks/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations/2020_iglesias_hypothalamus/iglesias_hypothal_hcp278_MNI152NLin2009cAsym_probability_maps.nii.gz)
+
+### Online 024
+
+[Brainnetome · BNA246](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-024) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-024) · [Project / 项目](https://atlas.brainnetome.org/download.html)
+
+- [bnatlas.nii.gz](https://raw.githubusercontent.com/brainnetome/bnatlasviewer/222a037a2295421156b50f4ec269ecdab59ebef0/content/bnatlas.nii.gz)
+
+### Online 026
+
+[Julich-Brain · 3.0.3 / 3.1](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-026) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-026) · [Project / 项目](https://github.com/canlab/Neuroimaging_Pattern_Masks/tree/master/Atlases_and_parcellations/2020_JulichBrain_v3.0.3)
+
+- [julichbrain3.nii.gz](https://raw.githubusercontent.com/ChristianGaser/cat12/6b71e09b92cb29cb58e40af65299ef00716bf279/templates_MNI152NLin2009cAsym/julichbrain3.nii.gz)
+
+### Online 027
+
+[CANLab2024](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-027) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-027) · [Project / 项目](https://github.com/canlab/Neuroimaging_Pattern_Masks/tree/master/Atlases_and_parcellations/2024_CANLab_atlas)
+
+- [openCANLab2024_MNI152NLin2009cAsym_coarse_2mm.mat](https://raw.githubusercontent.com/canlab/Neuroimaging_Pattern_Masks/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations/2024_CANLab_atlas/src/openCANLab2024_MNI152NLin2009cAsym_coarse_2mm.mat)
+
+### Online 028
+
+[Neuroparc · 1 mm volumes](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-028) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-028) · [Project / 项目](https://github.com/neurodata/neuroparc/tree/master/atlases/label/Human)
+
+- [Desikan_space-MNI152NLin6_res-1x1x1.nii.gz](https://raw.githubusercontent.com/neurodata/neuroparc/5a5e7469671e65cb58087c47b69d0edb71dc2966/atlases/label/Human/Desikan_space-MNI152NLin6_res-1x1x1.nii.gz)
+
+### Online 034
+
+[JHU ICBM-DTI-81 White-Matter Labels](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-034) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-034) · [Project / 项目](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html)
+
+- [JHU-ICBM-labels-1mm.nii.gz](https://git.fmrib.ox.ac.uk/api/v4/projects/813/repository/files/JHU%2FJHU-ICBM-labels-1mm.nii.gz/raw?ref=b3ad6133f723052d8295c48c68bbc8ab05961874&lfs=true)
+
+### Online 035
+
+[JHU White-Matter Tractography Atlas](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-035) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-035) · [Project / 项目](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html)
+
+- [JHU-ICBM-tracts-maxprob-thr25-1mm.nii.gz](https://git.fmrib.ox.ac.uk/api/v4/projects/813/repository/files/JHU%2FJHU-ICBM-tracts-maxprob-thr25-1mm.nii.gz/raw?ref=b3ad6133f723052d8295c48c68bbc8ab05961874&lfs=true)
+
+### Online 036
+
+[Juelich Histological Atlas](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-036) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-036) · [Project / 项目](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html)
+
+- [Juelich-maxprob-thr25-1mm.nii.gz](https://git.fmrib.ox.ac.uk/api/v4/projects/813/repository/files/Juelich%2FJuelich-maxprob-thr25-1mm.nii.gz/raw?ref=b3ad6133f723052d8295c48c68bbc8ab05961874&lfs=true)
+
+### Online 037
+
+[MNI Structural Atlas](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-037) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-037) · [Project / 项目](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html)
+
+- [MNI-maxprob-thr25-1mm.nii.gz](https://git.fmrib.ox.ac.uk/api/v4/projects/813/repository/files/MNI%2FMNI-maxprob-thr25-1mm.nii.gz/raw?ref=b3ad6133f723052d8295c48c68bbc8ab05961874&lfs=true)
+
+### Online 038
+
+[Human Sensorimotor Tracts Labels](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-038) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-038) · [Project / 项目](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html)
+
+- [SMATT-labels-1mm.nii.gz](https://git.fmrib.ox.ac.uk/api/v4/projects/813/repository/files/SMATT%2FSMATT-labels-1mm.nii.gz/raw?ref=b3ad6133f723052d8295c48c68bbc8ab05961874&lfs=true)
+
+### Online 039
+
+[Subthalamic Nucleus Atlas](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-039) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-039) · [Project / 项目](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html)
+
+- [STN-maxprob-thr0-0.5mm.nii.gz](https://git.fmrib.ox.ac.uk/api/v4/projects/813/repository/files/STN%2FSTN-maxprob-thr0-0.5mm.nii.gz/raw?ref=b3ad6133f723052d8295c48c68bbc8ab05961874&lfs=true)
+
+### Online 040
+
+[Oxford-Imanova Striatal Structural Atlas](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-040) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-040) · [Project / 项目](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html)
+
+- [striatum-structural-1mm.nii.gz](https://git.fmrib.ox.ac.uk/api/v4/projects/813/repository/files/Striatum%2Fstriatum-structural-1mm.nii.gz/raw?ref=b3ad6133f723052d8295c48c68bbc8ab05961874&lfs=true)
+
+### Online 041
+
+[Oxford-Imanova Striatal Connectivity Atlas 3 sub-regions](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-041) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-041) · [Project / 项目](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html)
+
+- [striatum-con-label-thr25-3sub-1mm.nii.gz](https://git.fmrib.ox.ac.uk/api/v4/projects/813/repository/files/Striatum%2Fstriatum-con-label-thr25-3sub-1mm.nii.gz/raw?ref=b3ad6133f723052d8295c48c68bbc8ab05961874&lfs=true)
+
+### Online 042
+
+[Oxford-Imanova Striatal Connectivity Atlas 7 sub-regions](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-042) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-042) · [Project / 项目](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html)
+
+- [striatum-con-label-thr25-7sub-1mm.nii.gz](https://git.fmrib.ox.ac.uk/api/v4/projects/813/repository/files/Striatum%2Fstriatum-con-label-thr25-7sub-1mm.nii.gz/raw?ref=b3ad6133f723052d8295c48c68bbc8ab05961874&lfs=true)
+
+### Online 043
+
+[Talairach Daemon Labels](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-043) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-043) · [Project / 项目](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html)
+
+- [Talairach-labels-1mm.nii.gz](https://git.fmrib.ox.ac.uk/api/v4/projects/813/repository/files/Talairach%2FTalairach-labels-1mm.nii.gz/raw?ref=b3ad6133f723052d8295c48c68bbc8ab05961874&lfs=true)
+
+### Online 044
+
+[Oxford Thalamic Connectivity Probability Atlas](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-044) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-044) · [Project / 项目](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html)
+
+- [Thalamus-maxprob-thr25-1mm.nii.gz](https://git.fmrib.ox.ac.uk/api/v4/projects/813/repository/files/Thalamus%2FThalamus-maxprob-thr25-1mm.nii.gz/raw?ref=b3ad6133f723052d8295c48c68bbc8ab05961874&lfs=true)
+
+### Online 045
+
+[XTRACT HCP Probabilistic Tract Atlases](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-045) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-045) · [Project / 项目](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html)
+
+- [xtract-tract-atlases-maxprob5-1mm.nii.gz](https://git.fmrib.ox.ac.uk/api/v4/projects/1004/repository/files/XTRACT%2Fxtract-tract-atlases-maxprob5-1mm.nii.gz/raw?ref=8755cb3200be3eae1e412209bc55b4b68cb3c0cb&lfs=true)
+
+### Online 046
+
+[XTRACT Neonate Probabilistic Tract Atlases](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-046) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-046) · [Project / 项目](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html)
+
+- [xtract-neo-tract-atlases-maxprob5-p8mm.nii.gz](https://git.fmrib.ox.ac.uk/api/v4/projects/1004/repository/files/XTRACT%2Fxtract-neo-tract-atlases-maxprob5-p8mm.nii.gz/raw?ref=8755cb3200be3eae1e412209bc55b4b68cb3c0cb&lfs=true)
+
+### Online 047
+
+[Mars Parietal connectivity-based parcellation](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-047) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-047) · [Project / 项目](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html)
+
+- [Parietal_thr75_summaryimage_1mm.nii.gz](https://git.fmrib.ox.ac.uk/api/v4/projects/813/repository/files/MarsParietalParcellation%2FParietal_thr75_summaryimage_1mm.nii.gz/raw?ref=b3ad6133f723052d8295c48c68bbc8ab05961874&lfs=true)
+
+### Online 048
+
+[Mars TPJ connectivity-based parcellation](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-048) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-048) · [Project / 项目](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html)
+
+- [TPJ_thr50_summaryimage_1mm.nii.gz](https://git.fmrib.ox.ac.uk/api/v4/projects/813/repository/files/MarsTPJParcellation%2FTPJ_thr50_summaryimage_1mm.nii.gz/raw?ref=b3ad6133f723052d8295c48c68bbc8ab05961874&lfs=true)
+
+### Online 049
+
+[Sallet Dorsal Frontal connectivity-based parcellation](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-049) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-049) · [Project / 项目](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html)
+
+- [DorsalFrontal_thr50_summaryimage_1mm.nii.gz](https://git.fmrib.ox.ac.uk/api/v4/projects/813/repository/files/SalletDorsalFrontalParcellation%2FDorsalFrontal_thr50_summaryimage_1mm.nii.gz/raw?ref=b3ad6133f723052d8295c48c68bbc8ab05961874&lfs=true)
+
+### Online 050
+
+[Neubert Ventral Frontal connectivity-based parcellation](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-050) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-050) · [Project / 项目](https://fsl.fmrib.ox.ac.uk/fsl/docs/install/index.html)
+
+- [VentralFrontal_thr75_summaryimage_1mm.nii.gz](https://git.fmrib.ox.ac.uk/api/v4/projects/813/repository/files/NeubertVentralFrontalParcellation%2FVentralFrontal_thr75_summaryimage_1mm.nii.gz/raw?ref=b3ad6133f723052d8295c48c68bbc8ab05961874&lfs=true)
+
+### Online 058
+
+[NatBrainLab · Catani / Thiebaut de Schotten](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-058) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-058) · [Project / 项目](https://github.com/rordenlab/MRIcroGL/tree/master/Resources/atlas)
+
+- [natbrainlab.nii.gz](https://raw.githubusercontent.com/rordenlab/MRIcroGL/d853f053d83aa8098caeddc001d276c3c5ecf8f4/Resources/atlas/natbrainlab.nii.gz)
+
+### Online 067
+
+[Thalamic nuclei · Lausanne / MIAL](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-067) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-067) · [Project / 项目](https://zenodo.org/records/1405484)
+
+- [thalamus.nii.gz](https://raw.githubusercontent.com/ChristianGaser/cat12/6b71e09b92cb29cb58e40af65299ef00716bf279/templates_MNI152NLin2009cAsym/thalamus.nii.gz)
+
+### Online 070
+
+[Neuromorphometrics · SPM](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-070) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-070) · [Project / 项目](https://github.com/spm/spm12/tree/main/tpm)
+
+- [labels_Neuromorphometrics.nii](https://raw.githubusercontent.com/spm/spm12/03ac9473cad402407b6472228377c0167fdc54b8/tpm/labels_Neuromorphometrics.nii)
+
+### Online 075
+
+[IBSR v2.0](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-075) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-075) · [Project / 项目](https://www.nitrc.org/frs/?group_id=48&release_id=3124)
+
+- [ibsr.nii.gz](https://raw.githubusercontent.com/ChristianGaser/cat12/6b71e09b92cb29cb58e40af65299ef00716bf279/templates_MNI152NLin2009cAsym/ibsr.nii.gz)
+
+### Online 077
+
+[OASIS-TRT-20 · Mindboggle](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-077) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-077) · [Project / 项目](https://osf.io/kgdey/)
+
+- [OASIS-TRT-20_jointfusion_DKT31_CMA_labels_in_MNI152_v2.nii.gz](https://raw.githubusercontent.com/nipy/mindboggle/bc10812979d42e94b8a01ad8f98b4ceae33169e5/mindboggle/data/OASIS-TRT-20_jointfusion_DKT31_CMA_labels_in_MNI152_v2.nii.gz)
+
+### Online 082
+
+[NextBrain · MNI152 1 mm derivative](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-082) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-082) · [Project / 项目](https://github.com/compneurobilbao/nextbrain-mni-atlas)
+
+- [nextbrain_wholebrain_MNI152_1mm.nii.gz](https://raw.githubusercontent.com/compneurobilbao/nextbrain-mni-atlas/27826640aa5d1644e135d8be99ae25194352428c/nextbrain_wholebrain_MNI152_1mm.nii.gz)
+
+### Online 083
+
+[JHU-MNI-SS Type II · Mori](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-083) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-083) · [Project / 项目](https://github.com/ChristianGaser/cat12/tree/main/templates_MNI152NLin2009cAsym)
+
+- [mori.nii.gz](https://raw.githubusercontent.com/ChristianGaser/cat12/6b71e09b92cb29cb58e40af65299ef00716bf279/templates_MNI152NLin2009cAsym/mori.nii.gz)
+
+### Online 085
+
+[CAT12 · Cobra](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-085) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-085) · [Project / 项目](https://github.com/ChristianGaser/cat12/tree/main/templates_MNI152NLin2009cAsym)
+
+- [cobra.nii.gz](https://raw.githubusercontent.com/ChristianGaser/cat12/6b71e09b92cb29cb58e40af65299ef00716bf279/templates_MNI152NLin2009cAsym/cobra.nii.gz)
+
+### Online 086
+
+[CAT12 · volumetric atlases](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-086) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-086) · [Project / 项目](https://github.com/ChristianGaser/cat12/tree/main/templates_MNI152NLin2009cAsym)
+
+- [neuromorphometrics.nii.gz](https://raw.githubusercontent.com/ChristianGaser/cat12/6b71e09b92cb29cb58e40af65299ef00716bf279/templates_MNI152NLin2009cAsym/neuromorphometrics.nii.gz)
+
+### Online 087
+
+[CAT12 · Anatomy 3](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-087) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-087) · [Project / 项目](https://github.com/ChristianGaser/cat12/tree/main/templates_MNI152NLin2009cAsym)
+
+- [anatomy3.nii.gz](https://raw.githubusercontent.com/ChristianGaser/cat12/6b71e09b92cb29cb58e40af65299ef00716bf279/templates_MNI152NLin2009cAsym/anatomy3.nii.gz)
+
+### Online 089
+
+[SPM TPM · IXI](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-089) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-089) · [Project / 项目](https://github.com/spm/spm12/tree/main/tpm)
+
+- [TPM.nii](https://raw.githubusercontent.com/spm/spm12/03ac9473cad402407b6472228377c0167fdc54b8/tpm/TPM.nii)
+
+### Online 111
+
+[ATAG (Keuken)](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-111) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-111) · [Project / 项目](https://www.nitrc.org/projects/atag/)
+
+- [Nonlinear_combined_masks_threshold033.nii.gz](https://raw.githubusercontent.com/canlab/Neuroimaging_Pattern_Masks/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations/2014_Keuken_7T_subcortex/Nonlinear_combined_masks_threshold033.nii.gz)
+
+### Online 114
+
+[MuSus-100](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-114) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-114) · [Project / 项目](https://github.com/SMILE-Lab-ShanghaiTech/MuSus-100_Atlas)
+
+- [mixed.nii.gz](https://raw.githubusercontent.com/SMILE-Lab-ShanghaiTech/MuSus-100_Atlas/e564cdb9a61df41ee08086d77c1049588eaa8b6d/label/mixed.nii.gz)
+
+### Online 115
+
+[HybraPD](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-115) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-115) · [Project / 项目](https://github.com/SMILE-Lab-ShanghaiTech/HybraPD)
+
+- [PD_template_label_08.nii.gz](https://raw.githubusercontent.com/SMILE-Lab-ShanghaiTech/HybraPD/14298f1cf8d29228238ca181060d1f40a0fa915f/PD_template_label_08.nii.gz)
+
+### Online 118
+
+[NMS-SNc](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-118) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-118) · [Project / 项目](https://github.com/apoorvasafai/NMS-SNc-atlas)
+
+- [SN_L_probatlas27_50.nii.gz](https://raw.githubusercontent.com/apoorvasafai/NMS-SNc-atlas/17119e158ef449f8bcddd7a988336061deb21425/SN_L_probatlas27_50.nii.gz)
+
+### Online 120
+
+[Nucleus accumbens (Cartmell)](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-120) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-120) · [Project / 项目](https://www.lead-dbs.org/release/download.php?id=data_pcloud)
+
+- [lh-presumed-core_MNI152NLin2009cAsym.nii.gz](https://raw.githubusercontent.com/canlab/Neuroimaging_Pattern_Masks/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations/2019_Cartmell_NAcCoreShell/src/lh-presumed-core_MNI152NLin2009cAsym.nii.gz)
+- [lh-presumed-shell_MNI152NLin2009cAsym.nii.gz](https://raw.githubusercontent.com/canlab/Neuroimaging_Pattern_Masks/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations/2019_Cartmell_NAcCoreShell/src/lh-presumed-shell_MNI152NLin2009cAsym.nii.gz)
+- [rh-presumed-core_MNI152NLin2009cAsym.nii.gz](https://raw.githubusercontent.com/canlab/Neuroimaging_Pattern_Masks/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations/2019_Cartmell_NAcCoreShell/src/rh-presumed-core_MNI152NLin2009cAsym.nii.gz)
+- [rh-presumed-shell_MNI152NLin2009cAsym.nii.gz](https://raw.githubusercontent.com/canlab/Neuroimaging_Pattern_Masks/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations/2019_Cartmell_NAcCoreShell/src/rh-presumed-shell_MNI152NLin2009cAsym.nii.gz)
+
+### Online 129
+
+[Levinson–Bari Limbic Brainstem Atlas](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-129) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-129) · [Project / 项目](https://www.uclahealth.org/departments/neurosurgery/research/research-grant-funding/surgical-neuromodulation-and-brain-mapping-lab/research-areas)
+
+- [01_LC_ATLAS_2022a.nii.gz](https://raw.githubusercontent.com/canlab/Neuroimaging_Pattern_Masks/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations/2023_levinson_bari_limbic_brainstem_atlas/src/01_LC_ATLAS_2022a.nii.gz)
+- [02_NTS_ATLAS_2022a.nii.gz](https://raw.githubusercontent.com/canlab/Neuroimaging_Pattern_Masks/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations/2023_levinson_bari_limbic_brainstem_atlas/src/02_NTS_ATLAS_2022a.nii.gz)
+- [03_VTA_ATLAS_2022a.nii.gz](https://raw.githubusercontent.com/canlab/Neuroimaging_Pattern_Masks/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations/2023_levinson_bari_limbic_brainstem_atlas/src/03_VTA_ATLAS_2022a.nii.gz)
+- [04_PAG_ATLAS_2022a.nii.gz](https://raw.githubusercontent.com/canlab/Neuroimaging_Pattern_Masks/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations/2023_levinson_bari_limbic_brainstem_atlas/src/04_PAG_ATLAS_2022a.nii.gz)
+- [05_DRN_ATLAS_2022ai.nii.gz](https://raw.githubusercontent.com/canlab/Neuroimaging_Pattern_Masks/961d0033f7074ef8d6c25c6ac318d016a92bba12/Atlases_and_parcellations/2023_levinson_bari_limbic_brainstem_atlas/src/05_DRN_ATLAS_2022ai.nii.gz)
+
+### Online 144
+
+[SUIT / Diedrichsen Anatom](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-144) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-144) · [Project / 项目](https://github.com/DiedrichsenLab/cerebellar_atlases)
+
+- [atl-Anatom_space-SUIT_dseg.nii](https://raw.githubusercontent.com/DiedrichsenLab/cerebellar_atlases/6857dfa732de6dd60c94da2f84d0b15ccf316618/Diedrichsen_2009/atl-Anatom_space-SUIT_dseg.nii)
+
+### Online 152
+
+[CHN fetal brain atlas](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-152) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-152) · [Project / 项目](https://github.com/Thea-Eddie-Amy/CHN-fetal-brain-atlas)
+
+- [Atlas_30w_labels.nii.gz](https://raw.githubusercontent.com/Thea-Eddie-Amy/CHN-fetal-brain-atlas/6c5d0e34a84dd17addccc18f4533b7bceca6b44d/Atlas_30w_labels.nii.gz)
+
+### Online 154
+
+[Ganglionic Eminence fetal atlas](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-154) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-154) · [Project / 项目](https://github.com/tommaso-ciceri/MRI-based-spatio-temporal-atlas-of-ganglionic-eminence)
+
+- [tissue-t30.00_dhcp.nii.gz](https://raw.githubusercontent.com/tommaso-ciceri/MRI-based-spatio-temporal-atlas-of-ganglionic-eminence/f6c04efcf56d75b06ae89c049f342373a9fba25a/parcellations/tissues_21/tissue-t30.00_dhcp.nii.gz)
+
+### Online 184
+
+[THOMAS · CAT12 conversion](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-184) · [中文](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-184) · [Project / 项目](https://github.com/ChristianGaser/cat12/tree/main/templates_MNI152NLin2009cAsym)
+
+- [thalamic_nuclei.nii.gz](https://raw.githubusercontent.com/ChristianGaser/cat12/6b71e09b92cb29cb58e40af65299ef00716bf279/templates_MNI152NLin2009cAsym/thalamic_nuclei.nii.gz)
+
+## Local only
+
+本机补充图谱及 017 的原版
+
+Choose **Connect local previews** and select your existing local edition HTML. Seven new local entries and the original 017 preview are accepted after digest verification. The page does not execute scripts in that file, upload its contents, or store them after the tab closes. You can also open a single authorized NIfTI file within a record. The original files and the local edition are not distributed here.
+
+选择“连接本机预览”并选取已有的扩展版 HTML。页面只接受通过校验的以下 7 项补充预览及 017 的原版本机预览，不执行文件中的脚本，不上传或持久保存文件内容。也可以在条目内打开获准使用的单个 NIfTI 文件。仓库不提供这些图谱文件及本机扩展版。
+
+[016 HippoSF · FreeSurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/SubfieldAtlasesICBMspace) · [017 ThalamicNuclei · FreeSurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/SubfieldAtlasesICBMspace) · [018 BrainstemSS · FreeSurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/SubfieldAtlasesICBMspace)
+
+017 also offers the CANlab reconstruction online. The FreeSurfer ICBM maps have no confirmed independent redistribution grant here. Extract the original .nii.gz and select one side for the hippocampus. The most likely channel wins, with channel 0 hidden.
+
+017 也可在线查看 CANlab 重建版。FreeSurfer ICBM 概率图的独立再发布权限尚未确认。解压后选择原版 .nii.gz，海马图谱一次打开一侧。取最大概率通道，通道 0 作为背景。
+
+[071 LONI LPBA40](https://resource.loni.usc.edu/resources/atlases-downloads/) · [074 Hammers n30r95](https://brain-development.org/brain-atlases/adult-brain-atlases/)
+
+Obtain LPBA40 or Hammers through the provider and follow the applicable agreement.
+
+LPBA40、Hammers 需遵守原项目的申请与使用协议。
+
+[080 BCI-DNI · BrainSuite](https://forums.brainsuite.org/download/)
+
+The local USCLobes example is a coarse test release. The full BCI-DNI atlas requires separate access.
+
+本机 USCLobes 粗分版限测试用途，完整 BCI-DNI 需另行获取。
+
+[108 DISTAL](https://www.lead-dbs.org/release/download.php?id=data_pcloud)
+
+The scope of permission for the separately downloaded DISTAL template bundle needs confirmation.
+
+DISTAL 独立模板包的授权范围仍待确认。
+
+[131 VTA 7T (Trutti)](https://osf.io/9pzj3/)
+
+The OSF maps have no confirmed separate redistribution grant here. Choose a single original hemisphere probability file to see coverage at 10% or more.
+
+未确认 OSF 数据的独立再发布授权。选择单侧原版概率图，显示概率至少 10% 的区域。

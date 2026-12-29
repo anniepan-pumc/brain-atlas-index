@@ -754,3 +754,40 @@ proprietary programs.  If your program is a subroutine library, you may
 consider it more useful to permit linking proprietary applications with the
 library.  If this is what you want to do, use the GNU Library General
 Public License instead of this License.
+
+Additional illustrated cuts / 新增示例
+
+FreeSurfer 8.1.0, fsaverage (013 and 076)
+The FreeSurfer terms above apply. Selected thresholded ex vivo labels and
+a new projection of the Mindboggle classifier are shown on the reference
+cortical ribbon. The cuts, colors and projection were prepared for this index.
+
+Mindboggle-101 (076)
+Arno Klein and Jason Tourville, 2012, https://doi.org/10.3389/fnins.2012.00171
+Core data https://doi.org/10.5281/zenodo.22070005, CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+The 101-participant DKT31 surface classifier was run on fsaverage.
+No manual WholeBrain subcortical labels or subject scans are supplied.
+
+MultiConn (059), OASIS30ANTs (090), MASSP 2021 (113), UNCInfant (168)
+The selected releases and authors are credited in PREVIEWS.md.
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Modifications include selected sections, colors and cropping.
+For 059, bundle counts are grouped into ranges.
+
+MNIPediatricAsym (175)
+SPDX-License-Identifier: LicenseRef-HPND-MNI
+
+Copyright (C) 1993-2004 Vladimir S. Fonov, Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University.
+Permission to use, copy, modify, and distribute this software and its documentation for any purpose and without fee is 
+hereby granted, provided that the above copyright notice appear in all copies. The authors and McGill University make 
+no representations about the suitability of this software for any purpose. It is provided “as is” without express or 
+implied warranty. The authors are not responsible for any data loss, equipment damage, property loss, or injury to 
+subjects or patients resulting from the use or misuse of this software package.
+
+Chinese adult multimodal atlas (180)
+Anqi Qiu and colleagues, https://github.com/bieqa/AdultBrainAtlas
+Attribution as specified at https://www.nitrc.org/projects/adultatlas/
+The images are sampled and recolored. Side labels are withheld.
+
+See PREVIEWS.md for version-specific sources and methods.

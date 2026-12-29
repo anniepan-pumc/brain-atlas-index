@@ -12,9 +12,12 @@
 
 试试 [AAL3](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-001)、[FreeSurfer aseg](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-005)、[Schaefer 2018](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-064) 或 [dHCP 新生儿图谱](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-161)。点击“预览”展开轴位、冠状位和矢状位切面。三个方向可独立换层，点选彩色区域可查看标签编号和已有的脑区名称。点击“放大”可查看大图。同一示例内的颜色用来区分区域。
 
-- **53 项内置示例**可离线查看。多数展示脑区标签，部分展示最大概率分区、概率分档或单个覆盖掩膜，具体类型见图下注释。
-- **18 项在线示例**在点击“从 GitHub 加载示例”后，从原项目读取文件。请先核对项目使用条件。
-- **打开本地标签图**支持带有正交方向信息的三维 NIfTI-1 非负整数分区，解压后不超过 128 MiB、3200 万体素。文件只在本机浏览器中处理，不会上传。表面网格、纤维流线、原始结构像及四维概率图无法直接作为离散标签图读取。
+勾选“仅看有预览的条目”可以筛选 **105 项公开示例**。其中有 95 项覆盖原本机版的条目，另有 10 项新增示例。
+
+- **61 项内置预览**支持离线浏览，例如 [Mindboggle-101](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-076)、[MASSP](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-113) 和 [UNC 新生儿图谱](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-168)。图下注明分区、概率图、覆盖掩膜或计数图的显示方式。
+- **44 项在线预览**在点击后从原项目读取并核验文件，在浏览器中生成切面。可试用 [JHU](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-034)、[XTRACT](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-045) 或 [伏隔核](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-120)。请遵守原项目的使用条件。
+- **另有 7 项仅供本机查看**。若已有扩展版，请点击“连接本机预览”并选择 `atlas-index-local.html`。连接后本标签页可查看 112 项，其中 [丘脑核团](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-017) 从 CANlab 在线重建版切换为 FreeSurfer 本机参考版，点击“断开”即可移除本机预览。文件内容不会上传。
+- **打开本地标签图**支持正交网格的非负整数三维 NIfTI-1 标签图，解压后上限为 128 MiB、3200 万体素。[海马与杏仁核](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-016)、[丘脑核团](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-017)、[脑干](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-018) 和 [VTA](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-131) 还支持条目中列出的特定版本概率图。
 
 切面仅供直观比较，定量分析请使用原始版本。详见[预览来源与处理方法](PREVIEWS.md)和[第三方声明](NOTICES.txt)。
 
