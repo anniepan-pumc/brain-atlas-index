@@ -8,6 +8,16 @@
 
 **185 项资源**　·　**10 个分类**　·　**228 条引用记录**　·　资料截至 2026 年 12 月 28 日
 
+## 查看图谱
+
+试试 [AAL3](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-001)、[FreeSurfer aseg](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-005)、[Schaefer 2018](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-064) 或 [dHCP 新生儿图谱](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-161)。点击“预览”展开轴位、冠状位和矢状位切面。三个方向可独立换层，点选彩色区域可查看标签编号和已有的脑区名称。点击“放大”可查看大图。同一示例内的颜色用来区分区域。
+
+- **53 项内置示例**可离线查看。多数展示脑区标签，部分展示最大概率分区、概率分档或单个覆盖掩膜，具体类型见图下注释。
+- **18 项在线示例**在点击“从 GitHub 加载示例”后，从原项目读取文件。请先核对项目使用条件。
+- **打开本地标签图**支持带有正交方向信息的三维 NIfTI-1 非负整数分区，解压后不超过 128 MiB、3200 万体素。文件只在本机浏览器中处理，不会上传。表面网格、纤维流线、原始结构像及四维概率图无法直接作为离散标签图读取。
+
+切面仅供直观比较，定量分析请使用原始版本。详见[预览来源与处理方法](PREVIEWS.md)和[第三方声明](NOTICES.txt)。
+
 ## 从研究问题开始
 
 | 研究问题 | 建议先看 | 选择时要核对什么 |
@@ -47,6 +57,6 @@
 
 ## 数据范围与反馈
 
-仓库仅收录检索信息和来源链接，不托管图谱文件、标签表、模型权重或受试者数据。获取和使用条件以相应版本的发布说明为准。条目顺序不代表性能排名。
+仓库收录检索信息、来源链接与选定的彩色切面，不托管图谱文件、标签表、模型权重或受试者数据。获取和使用条件以相应版本的发布说明为准。条目顺序不代表性能排名。
 
 [GIF](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-095)、[DeepNAT](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-102)、[PSP 皮层下图谱](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-117)、[JHU-neonate-SS](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-166) 和 [Chinese2020](https://anniepan-pumc.github.io/brain-atlas-index/?lang=zh#atlas-178) 仍需确认完整资源的获取途径。发现更新时，欢迎用中文或英文在 [GitHub Issues](https://github.com/anniepan-pumc/brain-atlas-index/issues) 提供条目编号、修正建议及来源链接。请勿附上可识别个人的信息、受试者影像或访问凭证。

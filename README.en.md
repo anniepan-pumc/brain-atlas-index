@@ -8,6 +8,16 @@ Find an atlas that matches your study population and image space, locate the fil
 
 **185 resources** · **10 categories** · **228 references** · Catalog snapshot of 28 December 2026
 
+## Preview an atlas
+
+Try [AAL3](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-001), [FreeSurfer aseg](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-005), [Schaefer 2018](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-064) or [the neonatal dHCP atlas](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-161). Select **Preview** to see axial, coronal and sagittal sections. Adjust each slider independently, select a region for its ID and available name, or choose **Enlarge**. Colors distinguish regions within that example.
+
+- **53 built-in examples** work offline. Most show regional labels. Some show maximum-probability regions, a probability scale or a single coverage mask, as marked in the panel.
+- **18 online examples** load directly from the source project when you select **Load example from GitHub**. Check the source terms first.
+- **Open local labels** reads an axis-aligned 3D NIfTI-1 label map in your browser. The file stays on your device. Use a nonnegative integer label volume up to 128 MiB uncompressed and 32 million voxels. Surface meshes, streamlines, anatomical scans and 4D maps cannot be read as discrete labels.
+
+These are selected cuts for visual comparison. Use the original release for measurements. See [preview sources and methods](PREVIEWS.md) and [third-party notices](NOTICES.txt).
+
 ## Start with a research question
 
 | Research question | Start here | What to check |
@@ -47,6 +57,6 @@ Record the atlas and software versions, file names, label key, reference space, 
 
 ## Scope and corrections
 
-The repository provides metadata and source links. Atlas files, label tables, model weights and participant data stay with their providers. Check the terms of each release. The order of entries does not rank performance.
+The repository provides metadata, source links and selected color previews. Atlas files, label tables, model weights and participant data stay with their providers. Check the terms of each release. The order of entries does not rank performance.
 
 Access to the complete resources remains unconfirmed for [GIF](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-095), [DeepNAT](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-102), the [PSP subcortical atlas](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-117), [JHU-neonate-SS](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-166) and [Chinese2020](https://anniepan-pumc.github.io/brain-atlas-index/?lang=en#atlas-178). To suggest an update, open a [GitHub issue](https://github.com/anniepan-pumc/brain-atlas-index/issues) in English or Chinese with the entry ID, correction and a source link. Keep personal information, participant images and credentials private.
